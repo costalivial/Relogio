@@ -1,48 +1,27 @@
-// RELÓGIO
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relogio e Temperatura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="clock">
+            <h2>Horario atual</h2>
+            <div id="clock">00:00:00</div>
+        </section>
+        
+        <section class="temperatura">
+            <h2>Temperatura</h2>
+            <p id="cidade">carregando cidade...</p>
+            <p id="temperatura">carregando temperatura</p>
 
-function atualizarRelogio() {
+            <button id="atualizar">atualizar temperatura</button>
 
-    const agora = new Date();
-
-    let horas = agora.getHours();
-    let minutos = agora.getMinutes();
-    let segundos = agora.getSeconds();
-
-    horas = String(horas).padStart(2, "0");
-    minutos = String(minutos).padStart(2, "0");
-    segundos = String(segundos).padStart(2, "0");
-
-    document.getElementById("relogio").textContent =
-        ${horas}:${minutos}:${segundos};
-}
-
-// Atualiza o relógio imediatamente
-atualizarRelogio();
-
-// Atualiza a cada 1 segundo
-setInterval(atualizarRelogio, 1000);
-
-
-// TEMPERATURA
-
-async function buscarTemperatura() {
-
-    const cidade = "Campinas";
-
-    document.getElementById("cidade").textContent =
-        cidade + " - SP";
-
-    document.getElementById("temperatura").textContent =
-        "Carregando temperatura...";
-
-    // API será colocada aqui
-}
-
-
-// Botão
-document.getElementById("atualizar").addEventListener("click", () => {
-    buscarTemperatura();
-});
-
-// Busca a temperatura quando a página abrir
-buscarTemperatura();
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
