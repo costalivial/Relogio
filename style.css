@@ -1,1 +1,75 @@
-/* Basic styling for a clock */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #f2f2f2;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+section {
+    margin: 20px 0;
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: #f7f7f7;
+}
+
+#relogio {
+    margin-top: 15px;
+
+    font-size: 45px;
+    font-weight: bold;
+}
+
+#cidade {
+    margin: 15px 0 5px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#temperatura {
+    font-size: 25px;
+
+    margin: 10px 0 20px;
+}
+
+button {
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
